@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!--
+      Targets .NET Framework 4.8 — pre-installed on Windows 10/11, no extra runtime needed.
+      Build requires either Visual Studio 2019+ or the .NET SDK (https://dot.net/download).
+      To build from a terminal:  dotnet publish -c Release
+    -->
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Nullable>disable</Nullable>
+    <LangVersion>9.0</LangVersion>
+    <AssemblyName>KeypressDisabler</AssemblyName>
+    <RootNamespace>KeypressDisabler</RootNamespace>
+    <ApplicationIcon />
+  </PropertyGroup>
+
+</Project>
